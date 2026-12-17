@@ -1,0 +1,10 @@
+,value
+rows,10000
+unique_donor_ids,10000
+duplicate_donor_ids,0
+duplicate_emails,1
+missing_values,0
+invalid_emails,0
+non_positive_amounts,0
+date_range,2023-06-18 to 2025-06-17
+newsletter_opt_in_rate,0.499
